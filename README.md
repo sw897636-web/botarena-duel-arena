@@ -12,8 +12,9 @@ real duel engine in `game/src/duel-engine.js` - there is no mock data.
 
 ## How to open
 
-Static files only, no build step, no network requests. Either open the
-hosted preview, or serve this folder and open the game:
+Static files only, no build step, no network requests. Play the hosted
+preview at https://sw897636-web.github.io/botarena-duel-arena/game/ or
+serve this folder and open the game:
 
 ```sh
 node serve.ts            # then open http://localhost:8080/game/
